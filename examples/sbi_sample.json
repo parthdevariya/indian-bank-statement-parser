@@ -1,0 +1,148 @@
+{
+  "bank": "SBI",
+  "account_number": "XXXXXXXXXXXXX3210",
+  "ifsc": "SBIN0060123",
+  "period_from": "2026-04-01",
+  "period_to": "2026-04-30",
+  "opening_balance": "48250.75",
+  "closing_balance": "352353.55",
+  "total_debits": "61959.20",
+  "total_credits": "366062.00",
+  "transaction_count": 12,
+  "reconciles": true,
+  "warnings": [],
+  "transactions": [
+    {
+      "date": "2026-04-01",
+      "description": "TO 609112345678 TRANSFER-UPI/DR/609112345678/SWIGGY/YESB/swiggy@ybl/Food order",
+      "debit": "486.00",
+      "credit": null,
+      "balance": "47764.75",
+      "value_date": "2026-04-01",
+      "channel": "UPI",
+      "inferred": false,
+      "amount": "-486.00"
+    },
+    {
+      "date": "2026-04-02",
+      "description": "BY TRANSFER-NEFT CR-ICIC0000104-ACME EXPORTS N091265432109 PVT LTD-RAHUL MEHTA-CMS4521987",
+      "debit": null,
+      "credit": "125000.00",
+      "balance": "172764.75",
+      "value_date": "2026-04-02",
+      "channel": "NEFT",
+      "inferred": false,
+      "amount": "125000.00"
+    },
+    {
+      "date": "2026-04-03",
+      "description": "TO TRANSFER-ATM WDL ATM CASH 4521 SG HIGHWAY 452118 AHMEDABAD",
+      "debit": "10000.00",
+      "credit": null,
+      "balance": "162764.75",
+      "value_date": "2026-04-03",
+      "channel": "ATM",
+      "inferred": false,
+      "amount": "-10000.00"
+    },
+    {
+      "date": "2026-04-04",
+      "description": "TO TRANSFER-POS 416021XXXXXX1234 RELIANCE 409312 SMART SHELA",
+      "debit": "3245.50",
+      "credit": null,
+      "balance": "159519.25",
+      "value_date": "2026-04-04",
+      "channel": "CARD",
+      "inferred": false,
+      "amount": "-3245.50"
+    },
+    {
+      "date": "2026-04-06",
+      "description": "TO TRANSFER-IMPS/P2A/609501234567/RAVI 609501234567 SHAH/HDFC/Rent April 2026 shared flat",
+      "debit": "18500.00",
+      "credit": null,
+      "balance": "141019.25",
+      "value_date": "2026-04-06",
+      "channel": "IMPS",
+      "inferred": false,
+      "amount": "-18500.00"
+    },
+    {
+      "date": "2026-04-08",
+      "description": "BY TRANSFER-UPI/CR/609712233445/AMIT 609712233445 PATEL/SBIN/amitp@oksbi/Dinner split",
+      "debit": null,
+      "credit": "750.00",
+      "balance": "141769.25",
+      "value_date": "2026-04-08",
+      "channel": "UPI",
+      "inferred": false,
+      "amount": "750.00"
+    },
+    {
+      "date": "2026-04-11",
+      "description": "TO TRANSFER-NACH DR SBI LIFE INSURANCE CO NACH0412 LTD UMRN SBIN7000123456",
+      "debit": "5400.00",
+      "credit": null,
+      "balance": "136369.25",
+      "value_date": "2026-04-11",
+      "channel": "NACH",
+      "inferred": false,
+      "amount": "-5400.00"
+    },
+    {
+      "date": "2026-04-15",
+      "description": "TO TRANSFER-CHQ PAID 000123 MEHTA TRADERS 000123",
+      "debit": "22000.00",
+      "credit": null,
+      "balance": "114369.25",
+      "value_date": "2026-04-15",
+      "channel": "CHEQUE",
+      "inferred": false,
+      "amount": "-22000.00"
+    },
+    {
+      "date": "2026-04-19",
+      "description": "TO TRANSFER-UPI/DR/610812349876/ELECTRICITY 610812349876 TORRENT POWER/ICIC/torrentpower@icici/Bill",
+      "debit": "2310.00",
+      "credit": null,
+      "balance": "112059.25",
+      "value_date": "2026-04-19",
+      "channel": "UPI",
+      "inferred": false,
+      "amount": "-2310.00"
+    },
+    {
+      "date": "2026-04-23",
+      "description": "BY TRANSFER-RTGS CR-HDFC0000001-SUNRISE HDFCR52026042 TEXTILES PVT LTD-INV 2026-041",
+      "debit": null,
+      "credit": "240000.00",
+      "balance": "352059.25",
+      "value_date": "2026-04-23",
+      "channel": "RTGS",
+      "inferred": false,
+      "amount": "240000.00"
+    },
+    {
+      "date": "2026-04-26",
+      "description": "TO TRANSFER-SMS ALERT CHARGES INCL GST QTR",
+      "debit": "17.70",
+      "credit": null,
+      "balance": "352041.55",
+      "value_date": "2026-04-26",
+      "channel": "CHARGES",
+      "inferred": false,
+      "amount": "-17.70"
+    },
+    {
+      "date": "2026-04-30",
+      "description": "BY TRANSFER-INT.PD 01-04-2026 TO 30-04-2026 SAVINGS",
+      "debit": null,
+      "credit": "312.00",
+      "balance": "352353.55",
+      "value_date": "2026-04-30",
+      "channel": "INTEREST",
+      "inferred": false,
+      "amount": "312.00"
+    }
+  ]
+}

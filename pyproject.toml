@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "indian-bank-statement-parser"
+version = "0.1.0"
+description = "Parse Indian bank statement PDFs (HDFC, ICICI, SBI, Axis, Kotak and more) into clean, balance-verified transactions. Runs fully offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Parth Devariya", email = "parth.devariya1@gmail.com" }]
+keywords = ["bank statement", "pdf", "india", "hdfc", "icici", "sbi", "axis", "kotak", "upi", "fintech", "accounting", "parser"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Topic :: Text Processing",
+]
+dependencies = ["pdfplumber>=0.10"]
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.5"]
+dev = ["pytest>=7", "reportlab>=4"]
+
+[project.scripts]
+bank-parse = "indian_bank_parser.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/parthdevariya/indian-bank-statement-parser"
+Issues = "https://github.com/parthdevariya/indian-bank-statement-parser/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/indian_bank_parser"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
