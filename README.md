@@ -3,7 +3,7 @@
 **Turn HDFC, ICICI, SBI, Axis and Kotak statement PDFs into clean, balance-checked transactions with one line of Python.**
 
 [![tests](https://github.com/parthdevariya/indian-bank-statement-parser/actions/workflows/tests.yml/badge.svg)](https://github.com/parthdevariya/indian-bank-statement-parser/actions/workflows/tests.yml)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![offline](https://img.shields.io/badge/runs-100%25%20offline-success)
 

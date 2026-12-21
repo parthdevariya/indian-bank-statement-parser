@@ -7,7 +7,7 @@ name = "indian-bank-statement-parser"
 version = "0.1.0"
 description = "Parse Indian bank statement PDFs (HDFC, ICICI, SBI, Axis, Kotak and more) into clean, balance-verified transactions. Runs fully offline."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Parth Devariya", email = "parth.devariya1@gmail.com" }]
 keywords = ["bank statement", "pdf", "india", "hdfc", "icici", "sbi", "axis", "kotak", "upi", "fintech", "accounting", "parser"]
